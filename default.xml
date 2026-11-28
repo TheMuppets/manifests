@@ -610,4 +610,6 @@
   <project name="TheMuppets/proprietary_vendor_zuk_z2_plus" />
   <project name="TheMuppets/proprietary_vendor_zuk_z2_row" />
   <project name="TheMuppets/repo_scan" />
+  <project name="TheMuppets/roprietary_vendor_motorola_roadstr" />
+  <project name="TheMuppets/roprietary_vendor_motorola_sm8750-common" />
 </manifest>
