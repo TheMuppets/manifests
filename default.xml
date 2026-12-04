@@ -356,6 +356,7 @@
   <project name="TheMuppets/proprietary_vendor_oneplus_sm8850-common" />
   <project name="TheMuppets/proprietary_vendor_oneplus_waffle" />
   <project name="TheMuppets/proprietary_vendor_oneplus_xueying" />
+  <project name="TheMuppets/proprietary_vendor_onn_SNA" />
   <project name="TheMuppets/proprietary_vendor_oppo" />
   <project name="TheMuppets/proprietary_vendor_osom_ingot" />
   <project name="TheMuppets/proprietary_vendor_osom_pyrite" />
