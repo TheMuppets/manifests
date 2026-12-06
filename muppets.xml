@@ -678,7 +678,7 @@
   <project name="TheMuppets/proprietary_vendor_xiaomi_enuma" path="vendor/xiaomi/enuma" groups="muppets,muppets_enuma" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_lmi" path="vendor/xiaomi/lmi" groups="muppets,muppets_lmi" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_munch" path="vendor/xiaomi/munch" groups="muppets,muppets_munch" clone-depth="1" />
-  <project name="TheMuppets/proprietary_vendor_xiaomi_sm8250-common" path="vendor/xiaomi/sm8250-common" groups="muppets,muppets_alioth,muppets_apollon,muppets_cas,muppets_cmi,muppets_lmi,muppets_munch,muppets_thyme,muppets_umi" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_sm8250-common" path="vendor/xiaomi/sm8250-common" groups="muppets,muppets_alioth,muppets_apollon,muppets_cas,muppets_cmi,muppets_elish,muppets_enuma,muppets_lmi,muppets_munch,muppets_thyme,muppets_umi" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_thyme" path="vendor/xiaomi/thyme" groups="muppets,muppets_thyme" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_umi" path="vendor/xiaomi/umi" groups="muppets,muppets_umi" clone-depth="1" />
 
