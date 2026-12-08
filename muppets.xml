@@ -53,7 +53,8 @@
 
   <!-- Ayn CQ8725S -->
   <project name="TheMuppets/proprietary_vendor_ayn_odin3" path="vendor/ayn/odin3" groups="muppets,muppets_odin3" clone-depth="1" />
-  <project name="TheMuppets/proprietary_vendor_ayn_cq8725s-common" path="vendor/ayn/cq8725s-common" groups="muppets,muppets_odin3" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_ayn_odin3portal" path="vendor/ayn/odin3portal" groups="muppets,muppets_odin3portal" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_ayn_cq8725s-common" path="vendor/ayn/cq8725s-common" groups="muppets,muppets_odin3,muppets_odin3portal" clone-depth="1" />
 
   <!-- Ayn QCS8550 -->
   <project name="TheMuppets/proprietary_vendor_ayn_odin2" path="vendor/ayn/odin2" groups="muppets,muppets_odin2" clone-depth="1" />
