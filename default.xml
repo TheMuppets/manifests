@@ -511,6 +511,7 @@
   <project name="TheMuppets/proprietary_vendor_xiaomi_Mi8937" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_alioth" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_apollon" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_aurore" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_beryllium" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_cas" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_cepheus" />
@@ -583,6 +584,7 @@
   <project name="TheMuppets/proprietary_vendor_xiaomi_sm8350-common" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_sm8450-common" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_sm8550-common" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_sm8650-common" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_socrates" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_surya" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_sweet" />
