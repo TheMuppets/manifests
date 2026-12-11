@@ -511,6 +511,7 @@
   <project name="TheMuppets/proprietary_vendor_xiaomi_Mi439" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_Mi8917" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_Mi8937" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_agate" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_alioth" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_apollon" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_aurore" />
