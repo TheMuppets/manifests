@@ -442,6 +442,8 @@
   <project name="TheMuppets/proprietary_vendor_samsung_gts7xl" />
   <project name="TheMuppets/proprietary_vendor_samsung_gts7xlwifi" />
   <project name="TheMuppets/proprietary_vendor_samsung_gts9wifi" />
+  <project name="TheMuppets/proprietary_vendor_samsung_m12" />
+  <project name="TheMuppets/proprietary_vendor_samsung_m12-common" />
   <project name="TheMuppets/proprietary_vendor_samsung_m20lte" />
   <project name="TheMuppets/proprietary_vendor_samsung_m21" />
   <project name="TheMuppets/proprietary_vendor_samsung_m31" />
