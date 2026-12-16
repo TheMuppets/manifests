@@ -501,6 +501,10 @@
   <project name="TheMuppets/proprietary_vendor_samsung_gts4lv" path="vendor/samsung/gts4lv" groups="muppets,muppets_gts4lv" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_samsung_gts4lvwifi" path="vendor/samsung/gts4lvwifi" groups="muppets,muppets_gts4lvwifi" clone-depth="1" />
 
+  <!-- Samsung m12 -->
+  <project name="TheMuppets/proprietary_vendor_samsung_m12-common" path="vendor/samsung/m12-common" groups="muppets,muppets_m12" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_samsung_m12" path="vendor/samsung/m12" groups="muppets,muppets_m12" clone-depth="1" />
+
   <!-- Samsung SM7125 -->
   <project name="TheMuppets/proprietary_vendor_samsung_sm7125-common" path="vendor/samsung/sm7125-common" groups="muppets,muppets_a52q,muppets_a72q" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_samsung_a52q" path="vendor/samsung/a52q" groups="muppets,muppets_a52q" clone-depth="1" />
