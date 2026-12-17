@@ -367,6 +367,7 @@
   <project name="TheMuppets/proprietary_vendor_oneplus_xueying" />
   <project name="TheMuppets/proprietary_vendor_onn_SNA" />
   <project name="TheMuppets/proprietary_vendor_oppo" />
+  <project name="TheMuppets/proprietary_vendor_oppo_findx" />
   <project name="TheMuppets/proprietary_vendor_osom_ingot" />
   <project name="TheMuppets/proprietary_vendor_osom_pyrite" />
   <project name="TheMuppets/proprietary_vendor_qcom_binaries" />
