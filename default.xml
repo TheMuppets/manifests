@@ -186,7 +186,10 @@
   <project name="TheMuppets/proprietary_vendor_lge_vs995" />
   <project name="TheMuppets/proprietary_vendor_lge_winglm" />
   <project name="TheMuppets/proprietary_vendor_malata" />
+  <project name="TheMuppets/proprietary_vendor_meizu_m1882" />
+  <project name="TheMuppets/proprietary_vendor_meizu_m1892" />
   <project name="TheMuppets/proprietary_vendor_meizu_m2468" />
+  <project name="TheMuppets/proprietary_vendor_meizu_sdm845-common" />
   <project name="TheMuppets/proprietary_vendor_motorola" />
   <project name="TheMuppets/proprietary_vendor_motorola_avatrn" />
   <project name="TheMuppets/proprietary_vendor_motorola_bangkk" />
