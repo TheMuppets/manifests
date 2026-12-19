@@ -143,6 +143,11 @@
   <!-- LGE timelm -->
   <project name="TheMuppets/proprietary_vendor_lge_timelm" path="vendor/lge/timelm" groups="muppets,muppets_timelm" clone-depth="1" />
 
+  <!-- Meizu SDM845 -->
+  <project name="TheMuppets/proprietary_vendor_meizu_sdm845-common" path="vendor/meizu/sdm845-common" groups="muppets,muppets_m1882,muppets_m1892" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_meizu_m1882" path="vendor/meizu/m1882" groups="muppets,muppets_m1882" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_meizu_m1892" path="vendor/meizu/m1892" groups="muppets,muppets_m1892" clone-depth="1" />
+
   <!-- Motorola Exynos9610 -->
   <project name="TheMuppets/proprietary_vendor_motorola_exynos9610-common" path="vendor/motorola/exynos9610-common" groups="muppets,muppets_kane,muppets_troika" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_motorola_kane" path="vendor/motorola/kane" groups="muppets,muppets_kane" clone-depth="1" />
