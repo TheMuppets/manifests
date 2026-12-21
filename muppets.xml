@@ -717,10 +717,11 @@
 
   <!-- Xiaomi SM8550 -->
   <project name="TheMuppets/proprietary_vendor_xiaomi_fuxi" path="vendor/xiaomi/fuxi" groups="muppets,muppets_fuxi" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_ishtar" path="vendor/xiaomi/ishtar" groups="muppets,muppets_ishtar" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_nuwa" path="vendor/xiaomi/nuwa" groups="muppets,muppets_nuwa" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_socrates" path="vendor/xiaomi/socrates" groups="muppets,muppets_socrates" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_xiaomi_vermeer" path="vendor/xiaomi/vermeer" groups="muppets,muppets_vermeer" clone-depth="1" />
-  <project name="TheMuppets/proprietary_vendor_xiaomi_sm8550-common" path="vendor/xiaomi/sm8550-common" groups="muppets,muppets_fuxi,muppets_nuwa,muppets_socrates,muppets_vermeer" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_sm8550-common" path="vendor/xiaomi/sm8550-common" groups="muppets,muppets_fuxi,xiaomi_ishtar,muppets_nuwa,muppets_socrates,muppets_vermeer" clone-depth="1" />
 
   <!-- Xiaomi SM8635 -->
   <project name="TheMuppets/proprietary_vendor_xiaomi_peridot" path="vendor/xiaomi/peridot" groups="muppets,muppets_peridot" clone-depth="1" />
