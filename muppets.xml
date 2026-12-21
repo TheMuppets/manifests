@@ -376,6 +376,12 @@
   <project name="TheMuppets/proprietary_vendor_oneplus_martini" path="vendor/oneplus/martini" groups="muppets,muppets_martini" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_oneplus_sm8350-common" path="vendor/oneplus/sm8350-common" groups="muppets,muppets_lemonade,muppets_lemonadep,muppets_lunaa,muppets_martini" clone-depth="1" />
 
+  <!-- OnePlus SM8450 -->
+  <project name="TheMuppets/proprietary_vendor_oneplus_ovaltine" path="vendor/oneplus/ovaltine" groups="muppets,muppets_ovaltine" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_realme_senna" path="vendor/realme/senna" groups="muppets,muppets_senna" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_realme_senna" path="vendor/realme/senna" groups="muppets,muppets_senna-jr" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_oneplus_sm8450-common" path="vendor/oneplus/sm8450-common" groups="muppets,muppets_ovaltine,muppets_senna,muppets_senna-jr" clone-depth="1" />
+
   <!-- OnePlus SM8550 -->
   <project name="TheMuppets/proprietary_vendor_oneplus_aston" path="vendor/oneplus/aston" groups="muppets,muppets_aston" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_oneplus_astonc" path="vendor/oneplus/astonc" groups="muppets,muppets_astonc" clone-depth="1" />
