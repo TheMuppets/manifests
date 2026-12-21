@@ -390,6 +390,8 @@
   <project name="TheMuppets/proprietary_vendor_realme_oscarru" />
   <project name="TheMuppets/proprietary_vendor_realme_piloti" />
   <project name="TheMuppets/proprietary_vendor_realme_pista" />
+  <project name="TheMuppets/proprietary_vendor_realme_senna" />
+  <project name="TheMuppets/proprietary_vendor_realme_senna-jr" />
   <project name="TheMuppets/proprietary_vendor_realme_sm6375-common" />
   <project name="TheMuppets/proprietary_vendor_retroidpocket_RP6" />
   <project name="TheMuppets/proprietary_vendor_retroidpocket_RPDuo" />
