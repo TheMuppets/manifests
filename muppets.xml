@@ -605,6 +605,9 @@
   <project name="TheMuppets/proprietary_vendor_xelex_P26" path="vendor/xelex/P26" groups="muppets,muppets_P26" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_xelex_mt6789-common" path="vendor/xelex/mt6789-common" groups="muppets,muppets_Q25,muppets_P26" clone-depth="1" />
 
+  <!-- Xiaomi duchamp -->
+  <project name="TheMuppets/proprietary_vendor_xiaomi_duchamp" path="vendor/xiaomi/duchamp" groups="muppets,muppets_duchamp" clone-depth="1" />
+
   <!-- Xiaomi Gale -->
   <project name="TheMuppets/proprietary_vendor_xiaomi_gale" path="vendor/xiaomi/gale" groups="muppets,muppets_gale" clone-depth="1" />
 
