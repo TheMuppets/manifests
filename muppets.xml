@@ -218,6 +218,10 @@
   <project name="TheMuppets/proprietary_vendor_motorola_river" path="vendor/motorola/river" groups="muppets,muppets_river" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_motorola_sdm632-common" path="vendor/motorola/sdm632-common" groups="muppets,muppets_channel,muppets_ocean,muppets_river" clone-depth="1" />
 
+  <!-- Motorola SM6125 -->
+  <project name="TheMuppets/proprietary_vendor_motorola_rav" path="vendor/motorola/rav" groups="muppets,muppets_rav" clone-depth="1" />
+  <project name="TheMuppets/proprietary_vendor_motorola_sm6125-common" path="vendor/motorola/sm6125-common" groups="muppets,muppets_rav" clone-depth="1" />
+
   <!-- Motorola SM6225 -->
   <project name="TheMuppets/proprietary_vendor_motorola_bathena" path="vendor/motorola/bathena" groups="muppets,muppets_bathena" clone-depth="1" />
   <project name="TheMuppets/proprietary_vendor_motorola_borneo" path="vendor/motorola/borneo" groups="muppets,muppets_borneo" clone-depth="1" />
